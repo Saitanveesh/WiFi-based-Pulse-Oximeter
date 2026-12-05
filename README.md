@@ -1,5 +1,11 @@
 # Wi-Fi Pulse Oximeter
 
+<!-- project-brief -->
+**Embedded systems / IoT** · `Educational prototype`
+
+Sensor acquisition, local display and connected monitoring; physical validation pending.
+<!-- /project-brief -->
+
 ![Wi-Fi Pulse Oximeter — ESP8266, MAX30100, OLED and Blynk architecture](docs/brand/pulse-oximeter-banner.svg)
 
 ![Prototype status](https://img.shields.io/badge/status-educational%20prototype-255D78)
